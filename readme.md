@@ -11,11 +11,20 @@ High-school student from Novi Sad, Serbia, interested in artificial intelligence
 
 I was born in 2009 in Novi Sad and attend the specialized IT and computer science class at Gimnazija "Jovan Jovanović Zmaj". I was accepted to Petnica Science Center in my first year of high school.
 
-## Projects
+Up-and-coming AI developer from Novi Sad, Serbia, building real-world machine learning systems for motorsport data.
 
-- **LapoAI**: co-founder. We're building Lapo, data-processing software for racing lap and telemetry data, with ML models for lap analysis (Electron, Python, C#).
-- An independent AI data-processing project.
+## Experience
 
+**Co-founder, LapoAI** (2026 – present)
+- Building Lapo, data-processing software that turns racing lap and telemetry data into clear, measurable insights.
+- Designing ML models for lap analysis (Python), with an Electron desktop app and C# components.
+- Working with Naučno-tehnološki park Novi Sad.
+
+**Independent AI project**
+- Developing an AI-powered data-processing pipeline on my own.
+
+**Petnica Science Center**
+- Accepted to Petnica in my first year of high school.
 ## Languages
 
 Serbian, English

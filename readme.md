@@ -20,19 +20,19 @@ Up-and-coming AI developer from Novi Sad, Serbia, building real-world machine le
 **Co-founder, LapoAI** (2026 – present)
 - Building Lapo, data-processing software.
 - Designing ML models.
-- 
+- Building the future of data
 
-** Microsoft **
+**Microsoft**
 - Spring MDCS intern at 16
 - Data science and AI
-
+- Transformer text model
 **UkisAi**
 - European startup ai lab based in Belgrade
 - LLM,Data,Test enviroments
-- Summer intern (one fo the first employees
+- Summer intern (one fo the first employees)
   
 **Petnica Science Center**
 - Accepted to Petnica in my first year of high school.
 ## Languages
 
-Serbian, English
+Serbian, English, German

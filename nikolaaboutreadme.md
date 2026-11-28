@@ -9,7 +9,7 @@ High-school student from Novi Sad, Serbia, interested in artificial intelligence
 
 ## About me
 
-I was born in 2008 in Novi Sad and attend the specialized IT and computer science class at Gimnazija "Jovan Jovanović Zmaj". I was accepted to Petnica Science Center in my first year of high school.
+I was born in 2009 in Novi Sad and attend the specialized IT and computer science class at Gimnazija "Jovan Jovanović Zmaj". I was accepted to Petnica Science Center in my first year of high school.
 
 ## Projects
 

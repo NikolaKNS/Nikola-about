@@ -26,6 +26,7 @@ Up-and-coming AI developer from Novi Sad, Serbia, building real-world machine le
 - Spring MDCS intern at 16
 - Data science and AI
 - Transformer text model
+  
 **UkisAi**
 - European startup ai lab based in Belgrade
 - LLM,Data,Test enviroments

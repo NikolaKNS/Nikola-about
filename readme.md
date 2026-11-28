@@ -22,11 +22,11 @@ Up-and-coming AI developer from Novi Sad, Serbia, building real-world machine le
 - Designing ML models.
 - 
 
-** Microsoft
+** Microsoft **
 - Spring MDCS intern at 16
 - Data science and AI
 
-**UkisAi
+**UkisAi**
 - European startup ai lab based in Belgrade
 - LLM,Data,Test enviroments
 - Summer intern (one fo the first employees
